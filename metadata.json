@@ -1,0 +1,6 @@
+{
+  "name": "Masum Calculator",
+  "description": "সহজ বাংলা ক্যালকুলেটর এবং দৈনিক আয়-ব্যয়ের হিসাব খাতা — যেকোনো ফোনে ডাউনলোড ও অফলাইনে ব্যবহারযোগ্য।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
